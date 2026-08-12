@@ -11,7 +11,7 @@
     --texto: #333;
     --texto-suave: #666;
     --branco: #fff;
-    --sombra: 0 8px 32px rgba(0,0,0,.10);
+    --sombra: 0 8px 32px rgba(0, 0, 0, .10);
     --transition: .25s ease;
 }
 
@@ -213,7 +213,7 @@ body {
     width: 350px;
     height: 350px;
     border-radius: 50%;
-    background: rgba(255,255,255,.15);
+    background: rgba(255, 255, 255, .15);
     top: -80px;
     right: -80px;
 }
@@ -224,7 +224,7 @@ body {
     width: 200px;
     height: 200px;
     border-radius: 50%;
-    background: rgba(255,255,255,.10);
+    background: rgba(255, 255, 255, .10);
     bottom: -40px;
     left: -40px;
 }
@@ -238,7 +238,7 @@ body {
     background: var(--branco);
     border-radius: 22px;
     overflow: hidden;
-    box-shadow: 0 16px 48px rgba(0,0,0,.18);
+    box-shadow: 0 16px 48px rgba(0, 0, 0, .18);
     transition: transform var(--transition);
     position: relative;
     z-index: 1;
@@ -263,8 +263,15 @@ body {
 }
 
 @keyframes bounce {
-    0%, 100% { transform: translateY(0); }
-    50%       { transform: translateY(-8px); }
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
 }
 
 .mapa-circulo {
@@ -272,14 +279,21 @@ body {
     width: 100px;
     height: 100px;
     border-radius: 50%;
-    background: rgba(255,255,255,.25);
-    border: 2px solid rgba(255,255,255,.5);
+    background: rgba(255, 255, 255, .25);
+    border: 2px solid rgba(255, 255, 255, .5);
     animation: pulse 2s infinite;
 }
 
 @keyframes pulse {
-    0%   { transform: scale(1);   opacity: 1; }
-    100% { transform: scale(1.8); opacity: 0; }
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1.8);
+        opacity: 0;
+    }
 }
 
 /* CORPO DO CARD */
@@ -393,15 +407,22 @@ body {
     display: flex;
     align-items: center;
     gap: 10px;
-    box-shadow: 0 8px 24px rgba(0,0,0,.14);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .14);
     z-index: 2;
     animation: slideUp .6s ease .3s both;
     max-width: 220px;
 }
 
 @keyframes slideUp {
-    from { opacity: 0; transform: translateY(20px); }
-    to   { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .flutuante-icone {
@@ -499,4 +520,22 @@ body {
         bottom: 20px;
         left: 20px;
     }
+}
+
+@media (max-width: 500px) {
+
+    body {
+        padding: auto, 1rem;
+        width: 100%;
+
+    }
+
+    header {
+        justify-content: space-between;
+    }
+
+    .açoes {
+        justify-content: space-between;
+    }
+
 }
