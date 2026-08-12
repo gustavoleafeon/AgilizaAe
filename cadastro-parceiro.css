@@ -341,3 +341,300 @@ textarea::placeholder {
         min-width: 40px;
     }
 }
+
+/* =========================
+   RESPONSIVO CADASTRO PARCEIRO - 500px
+   ========================= */
+
+@media (max-width: 500px) {
+    .cp-card {
+        padding: 0;
+        border-radius: 12px;
+        margin: 0;
+    }
+
+    .cp-topo {
+        gap: 6px;
+    }
+
+    .cp-badge {
+        font-size: 9px;
+        padding: 3px 10px;
+    }
+
+    /* STEPS */
+    .cp-steps {
+        gap: 0;
+        margin: 12px 0 16px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        justify-content: flex-start;
+    }
+
+    .cp-steps::-webkit-scrollbar {
+        display: none;
+    }
+
+    .cp-step {
+        min-width: 40px;
+        font-size: 9px;
+        flex-shrink: 0;
+    }
+
+    .cp-step span {
+        display: none;
+    }
+
+    .cp-step-num {
+        width: 22px;
+        height: 22px;
+        font-size: 10px;
+        border-width: 1.5px;
+    }
+
+    .cp-step-linha {
+        min-width: 16px;
+        margin-bottom: 14px;
+    }
+
+    /* ETAPAS */
+    .cp-etapa {
+        padding: 0;
+    }
+
+    .auth-secao {
+        margin-bottom: 14px;
+    }
+
+    .auth-secao-label {
+        font-size: 10px;
+        margin-bottom: 8px;
+        padding-bottom: 6px;
+    }
+
+    .auth-secao-desc {
+        font-size: 11px;
+        margin: -6px 0 10px;
+    }
+
+    .campo-grupo.dois,
+    .campo-grupo.tres {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        margin-bottom: 8px;
+    }
+
+    .campo-grupo.cep-grupo {
+        grid-template-columns: 1fr;
+    }
+
+    .campo label {
+        font-size: 11px;
+    }
+
+    .campo input,
+    .campo select,
+    .campo textarea {
+        padding: 8px 10px;
+        font-size: 12px;
+        border-radius: 8px;
+        border-width: 1.5px;
+    }
+
+    .campo textarea {
+        min-height: 60px;
+        font-size: 12px;
+    }
+
+    .input-cep {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .btn-cep {
+        padding: 8px;
+        width: 100%;
+        font-size: 12px;
+        border-radius: 8px;
+    }
+
+    .erro {
+        font-size: 10px;
+        min-height: 12px;
+    }
+
+    .input-senha input {
+        padding-right: 32px;
+    }
+
+    .toggle-senha {
+        right: 6px;
+        font-size: 13px;
+    }
+
+    /* CATEGORIAS */
+    .cp-categorias {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 6px;
+        margin-top: 2px;
+    }
+
+    .cp-categoria-card {
+        padding: 10px 6px;
+        border-radius: 8px;
+        gap: 3px;
+        border-width: 1.5px;
+    }
+
+    .cp-categoria-icone {
+        font-size: 20px;
+    }
+
+    .cp-categoria-card strong {
+        font-size: 10px;
+    }
+
+    .cp-categoria-card small {
+        font-size: 8px;
+    }
+
+    /* NAVEGAÇÃO */
+    .cp-nav-etapa {
+        flex-direction: row;
+        gap: 8px;
+        margin-top: 4px;
+        padding-top: 4px;
+        flex-wrap: wrap;
+    }
+
+    .cp-nav-voltar-only {
+        justify-content: flex-start;
+    }
+
+    .btn-voltar {
+        font-size: 12px;
+        padding: 6px 0;
+    }
+
+    .btn-proximo {
+        min-width: 100px;
+        padding: 8px 12px;
+        font-size: 13px;
+        border-radius: 8px;
+        flex: 1;
+    }
+
+    .cp-nav-etapa .btn-auth {
+        flex: 1;
+        min-width: 80px;
+    }
+
+    .cp-nav-etapa .btn-voltar {
+        flex: 0 0 auto;
+    }
+
+    /* RESUMO */
+    .cp-resumo {
+        padding: 10px 12px;
+        border-radius: 8px;
+        margin-bottom: 12px;
+    }
+
+    .cp-resumo-titulo {
+        font-size: 10px;
+        margin-bottom: 6px;
+    }
+
+    .cp-resumo-linha {
+        font-size: 11px;
+        padding: 3px 0;
+    }
+
+    .cp-resumo-linha span:last-child {
+        max-width: 50%;
+        font-size: 11px;
+    }
+
+    /* TERMOS */
+    .cp-termos-label {
+        font-size: 11px;
+        gap: 6px;
+    }
+
+    .cp-termos-label input[type="checkbox"] {
+        width: 14px;
+        height: 14px;
+        margin-top: 1px;
+    }
+
+    /* BOTÃO FINAL */
+    .auth-acoes .btn-auth {
+        padding: 10px;
+        font-size: 13px;
+        border-radius: 8px;
+    }
+
+    /* TOAST */
+    .toast {
+        font-size: 12px;
+        padding: 8px 16px;
+        bottom: 16px;
+        left: 10px;
+        right: 10px;
+        transform: translateX(0) translateY(20px);
+        white-space: normal;
+        text-align: center;
+        border-radius: 10px;
+    }
+
+    .toast.ativo {
+        transform: translateX(0) translateY(0);
+    }
+}
+
+@media (max-width: 380px) {
+    .cp-categorias {
+        grid-template-columns: 1fr 1fr;
+        gap: 4px;
+    }
+
+    .cp-categoria-card {
+        padding: 8px 4px;
+    }
+
+    .cp-categoria-icone {
+        font-size: 16px;
+    }
+
+    .cp-categoria-card strong {
+        font-size: 9px;
+    }
+
+    .cp-categoria-card small {
+        font-size: 7px;
+    }
+
+    .campo input,
+    .campo select,
+    .campo textarea {
+        padding: 6px 8px;
+        font-size: 11px;
+    }
+
+    .btn-proximo {
+        font-size: 12px;
+        padding: 6px 10px;
+        min-width: 80px;
+    }
+
+    .cp-step {
+        min-width: 32px;
+    }
+
+    .cp-step-num {
+        width: 18px;
+        height: 18px;
+        font-size: 8px;
+    }
+}

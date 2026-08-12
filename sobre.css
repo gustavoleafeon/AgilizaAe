@@ -8,7 +8,7 @@
     --branco: #fff;
     --verde: #b7d4b2;
     --transition: .25s ease;
-    --sombra: 0 4px 24px rgba(0,0,0,.08);
+    --sombra: 0 4px 24px rgba(0, 0, 0, .08);
 }
 
 * {
@@ -42,7 +42,7 @@ body {
 
 .eyebrow--branco {
     color: white;
-    background: rgba(255,255,255,.2);
+    background: rgba(255, 255, 255, .2);
 }
 
 /* =========================
@@ -369,7 +369,7 @@ body {
 
 .impacto-titulo p {
     font-size: 16px;
-    color: rgba(255,255,255,.8);
+    color: rgba(255, 255, 255, .8);
     margin-bottom: 52px;
 }
 
@@ -379,13 +379,13 @@ body {
     gap: 2px;
     max-width: 780px;
     margin: 0 auto;
-    background: rgba(255,255,255,.15);
+    background: rgba(255, 255, 255, .15);
     border-radius: 16px;
     overflow: hidden;
 }
 
 .impacto-item {
-    background: rgba(255,255,255,.08);
+    background: rgba(255, 255, 255, .08);
     padding: 32px 20px;
     display: flex;
     flex-direction: column;
@@ -395,7 +395,7 @@ body {
 }
 
 .impacto-item:hover {
-    background: rgba(255,255,255,.15);
+    background: rgba(255, 255, 255, .15);
 }
 
 .impacto-item strong {
@@ -408,7 +408,7 @@ body {
 
 .impacto-item span {
     font-size: 13px;
-    color: rgba(255,255,255,.8);
+    color: rgba(255, 255, 255, .8);
 }
 
 /* =========================
@@ -585,5 +585,252 @@ body {
 
     .impacto-grid {
         grid-template-columns: 1fr;
+    }
+}
+
+/* =========================
+   RESPONSIVO SOBRE - 500px
+   ========================= */
+
+@media (max-width: 500px) {
+    .sobre-hero {
+        padding: 30px 16px;
+        gap: 24px;
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .sobre-hero-conteudo h1 {
+        font-size: 26px;
+    }
+
+    .sobre-hero-conteudo p {
+        font-size: 14px;
+    }
+
+    .hero-stat-card {
+        padding: 20px 24px;
+        width: 100%;
+    }
+
+    .hero-stat-card span {
+        font-size: 32px;
+    }
+
+    .hero-stat-card strong {
+        font-size: 22px;
+    }
+
+    .hero-stat-card p {
+        font-size: 12px;
+    }
+
+    .mvv {
+        grid-template-columns: 1fr;
+        border: none;
+    }
+
+    .mvv-card {
+        padding: 24px 16px;
+        border-right: none;
+        border-bottom: 1px solid #ececec;
+        border-radius: 0;
+    }
+
+    .mvv-card:last-child {
+        border-bottom: none;
+    }
+
+    .mvv-card--destaque {
+        border-radius: 0;
+    }
+
+    .mvv-icone {
+        font-size: 28px;
+    }
+
+    .mvv-card h3 {
+        font-size: 17px;
+    }
+
+    .mvv-card p {
+        font-size: 13px;
+    }
+
+    .historia {
+        grid-template-columns: 1fr;
+        padding: 30px 16px;
+        gap: 32px;
+    }
+
+    .historia-texto h2 {
+        font-size: 26px;
+    }
+
+    .historia-texto p {
+        font-size: 13px;
+    }
+
+    .historia-item {
+        padding-bottom: 24px;
+        gap: 12px;
+    }
+
+    .historia-item:not(:last-child)::before {
+        left: 8px;
+        top: 20px;
+    }
+
+    .historia-bolinha {
+        width: 18px;
+        height: 18px;
+        outline-width: 1.5px;
+        margin-top: 1px;
+    }
+
+    .historia-ano {
+        font-size: 10px;
+    }
+
+    .historia-conteudo h4 {
+        font-size: 14px;
+    }
+
+    .historia-conteudo p {
+        font-size: 12px;
+    }
+
+    .time {
+        padding: 30px 16px;
+    }
+
+    .time-titulo {
+        margin-bottom: 28px;
+    }
+
+    .time-titulo h2 {
+        font-size: 24px;
+    }
+
+    .time-titulo p {
+        font-size: 14px;
+    }
+
+    .time-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .membro {
+        padding: 16px 12px;
+        border-radius: 12px;
+    }
+
+    .membro-avatar {
+        width: 48px;
+        height: 48px;
+        font-size: 16px;
+    }
+
+    .membro h4 {
+        font-size: 13px;
+    }
+
+    .membro span {
+        font-size: 10px;
+    }
+
+    .membro p {
+        font-size: 11px;
+    }
+
+    .impacto {
+        padding: 30px 16px;
+    }
+
+    .impacto-titulo h2 {
+        font-size: 24px;
+    }
+
+    .impacto-titulo p {
+        font-size: 14px;
+        margin-bottom: 28px;
+    }
+
+    .impacto-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 1px;
+        border-radius: 10px;
+    }
+
+    .impacto-item {
+        padding: 20px 12px;
+    }
+
+    .impacto-item strong {
+        font-size: 24px;
+    }
+
+    .impacto-item span {
+        font-size: 11px;
+    }
+
+    .sobre-cta {
+        padding: 30px 16px;
+    }
+
+    .sobre-cta h2 {
+        font-size: 22px;
+    }
+
+    .sobre-cta p {
+        font-size: 14px;
+        margin-bottom: 24px;
+    }
+
+    .sobre-cta-acoes {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .sobre-cta-acoes .btn-principal,
+    .sobre-cta-acoes .btn-secundario {
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 380px) {
+    .sobre-hero-conteudo h1 {
+        font-size: 22px;
+    }
+
+    .time-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .membro {
+        padding: 12px 8px;
+    }
+
+    .membro-avatar {
+        width: 40px;
+        height: 40px;
+        font-size: 14px;
+    }
+
+    .membro h4 {
+        font-size: 12px;
+    }
+
+    .impacto-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .impacto-item strong {
+        font-size: 20px;
     }
 }
